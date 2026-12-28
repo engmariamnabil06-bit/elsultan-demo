@@ -392,3 +392,9 @@ video,iframe{max-width:100%}
   .fc .q{font-size:14.5px}
   .fc small{align-self:flex-end;margin-top:auto}
 }
+
+/* v35: footer identity block sits on one shared right edge - portrait rightmost, name to its left,
+   then the two credit lines right-aligned to the same edge */
+.sf-id{justify-content:flex-start}
+.sf-credit{align-items:flex-end;justify-items:end;text-align:right}
+.sf-credit .sf-powered,.sf-credit .sf-built{text-align:right}
