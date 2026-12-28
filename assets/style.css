@@ -252,3 +252,8 @@ video,iframe{max-width:100%}
 .portrait .frame::after,.portrait .frame::before{display:none!important}
 .portrait img{border-radius:0!important;mix-blend-mode:normal!important}
 .portrait img{filter:drop-shadow(0 26px 26px var(--cut-shadow))!important}
+
+.fpower{display:flex;align-items:center;gap:7px;direction:ltr;font-size:11.5px;opacity:.72;margin:14px 0 0}
+.fpower img{width:18px;height:18px;flex:0 0 auto}
+.fbuilt{direction:ltr;font-size:11.5px;opacity:.58;margin-top:5px}
+.fbuilt a{text-decoration:underline}
