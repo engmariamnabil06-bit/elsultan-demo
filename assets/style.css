@@ -307,3 +307,7 @@ video,iframe{max-width:100%}
 
 /* header mark = his face */
 .seal-photo{background-image:url(cut.webp)!important;background-repeat:no-repeat!important;background-size:224%!important;background-position:50% 0%!important;background-color:#2A2119!important;border-color:var(--gold)!important;overflow:hidden}
+
+/* readable hover on dark contexts: outlined buttons keep a light label on a tinted fill */
+.on-dark .btn-line{color:#F7EBDC;border-color:rgba(247,235,220,.34);background:transparent}
+.on-dark .btn-line:hover{background:rgba(247,235,220,.13);border-color:rgba(247,235,220,.6);color:#F7EBDC}
