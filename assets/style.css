@@ -384,3 +384,11 @@ video,iframe{max-width:100%}
 .sf-face img{object-fit:cover;object-position:center 22%}
 .sf-nm{align-content:center}
 @media (max-width:560px){.sf-face{width:56px;height:56px;border-radius:13px}}
+
+/* v34 · flash cards read as a row of four on wide screens instead of two very wide boxes */
+@media(min-width:1000px){
+  .flash{grid-template-columns:repeat(4,1fr);gap:12px}
+  .fc{min-height:136px;padding:16px;justify-content:space-between}
+  .fc .q{font-size:14.5px}
+  .fc small{align-self:flex-end;margin-top:auto}
+}
