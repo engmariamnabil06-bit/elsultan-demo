@@ -365,3 +365,7 @@ video,iframe{max-width:100%}
 .fc{position:relative;overflow:hidden}
 .fc::after{content:"";position:absolute;inset-block-start:12px;inset-inline-end:12px;width:11px;height:11px;border-top:1px solid rgba(201,162,74,.6);border-inline-end:1px solid rgba(201,162,74,.6);opacity:.6;transition:.25s}
 .fc:hover::after,.fc.open::after{opacity:1}
+
+/* v31: portrait credit face in the footer + official planet mark */
+.sf-credit-face{width:20px;height:20px;object-fit:contain;margin-inline-end:7px;vertical-align:-5px;display:inline-block}
+.sf-powered img{width:18px;height:18px;border-radius:0}
